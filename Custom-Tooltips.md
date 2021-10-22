@@ -46,7 +46,7 @@ TooltipFactories create text for the tooltip to display. There is a huge variety
 The simplest way to define a TooltipFactory is by just writing text in between `""`. This will just display the text in between the quotes in a single line.
 Another way to define a TooltipFactrory is to create multiple TooltipFactories in between `[]`. This will display the factories one after the other on separate lines.
 ### Long form
-When using complex TooltipFactories, one must create a JSON object containing a field called `"id"` which specifies the TooltipFactory which will be used. A list of valid `id`s can be found _here_
+When using complex TooltipFactories, you must create a JSON object containing a field called `"id"` which specifies the TooltipFactory which will be used. A list of valid `id`s can be found _here_
 ## TooltipConditions
 TooltipConditions evaluate when a tooltip should be shown to the player. As with the TooltipFactories, there is a bunch of different conditions implemented.
 ### Short form
