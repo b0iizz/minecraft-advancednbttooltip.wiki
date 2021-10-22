@@ -1,4 +1,4 @@
-## A few remark at the beginning
+## A few remarks at the beginning
 To create custom tooltips, you need to be able to create and understand JSON yourself. If you do not know how JSON works, I would highly encourage you to read something about that first, before using it to create custom tooltips.
 ## Getting started
 To create a custom tooltip, just create a resourcepack containing a file 
