@@ -39,7 +39,7 @@ To create a custom tooltip, just create a resourcepack containing a file
 ```
 This might look quite intimidating at first but in the following we will learn how everything works there.
 ## A brief overview of the custom tooltip format
-The root JSON has two children: `"text"` and `"condition"`. `"text"` defines a so-called TooltipFactory, `"condition"` defines a so-called TooltipCondition. Both of these fields are always required.
+The root JSON has two children: `"text"` and `"condition"`. `"text"` defines a so-called **TooltipFactory**, `"condition"` defines a so-called **TooltipCondition**. Both of these fields are always required.
 ## TooltipFactories
 TooltipFactories create text for the tooltip to display. There is a huge variety of them, all requiring a different set of parameters.
 ### Short form
