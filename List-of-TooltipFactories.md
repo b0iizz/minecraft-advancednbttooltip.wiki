@@ -1,5 +1,7 @@
 This is a List of valid text generators (so-called TooltipFactories) of this mod.
 # General TooltipFactories
+## `id` `empty`
+* Its just nothing
 ## `id` `literal`
 * **Fields:** `"text"`
 * Behaves like the short form `""`.
