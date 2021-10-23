@@ -44,7 +44,7 @@ The root JSON has two children: `"text"` and `"condition"`. `"text"` defines a s
 TooltipFactories create text for the tooltip to display. There is a huge variety of them, all requiring a different set of parameters.
 ### Short form
 The simplest way to define a TooltipFactory is by just writing text in between `""`. This will just display the text in between the quotes in a single line.
-Another way to define a TooltipFactrory is to create multiple TooltipFactories in between `[]`. This will display the factories one after the other on separate lines.
+Another way to define a TooltipFactory is to create multiple TooltipFactories in between `[]`. This will display the factories one after the other on separate lines.
 ### Long form
 When using complex TooltipFactories, you must create a JSON object containing a field called `"id"` which specifies the TooltipFactory which will be used. A list of valid `id`s can be found [here](https://github.com/b0iizz/minecraft-advancednbttooltip/wiki/List-of-TooltipFactories)
 ## TooltipConditions
