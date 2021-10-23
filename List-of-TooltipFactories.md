@@ -8,9 +8,6 @@ This is a List of valid text generators (so-called TooltipFactories) of this mod
 ### `id` `formatted`
 * **Fields:** `"text"` (_Required_) `"bold"` `"italic"` `"strikethrough"` `"underline"` `"obfuscated"` `"centered"` (_All Optional: default false_) `"color"` (_Optional: no default value_)
 * Formats the given TooltipFactory `text` according to the given format specifications. Please note that the `centered` parameter just centers the lines in relation to each other not to the whole tooltip itself
-### `id` `effect`
-* **Fields:** `"rawId"` `"duration"` (_Both Required_) `"strength"` (_Optional: no default value_)
-* For each of the lines of the TooltipFactories `rawId`, `duration` and `strength` a potion effect tooltip is generated based on the given information on each line
 ### `id` `conditional`
 * **Fields:** `"condition"` `"success"` `"fail"`
 * Gives either the same output as the TooltipFactory `success` if the TooltipCondition `condition` is met or else the same output as the TooltipFactory `fail`
@@ -34,3 +31,6 @@ or
 lineA1 lineB1 
 lineA2 lineB2
 ```
+### `id` `effect`
+* **Fields:** `"rawId"` `"duration"` (_Both Required_) `"strength"` (_Optional: no default value_)
+* For each of the lines of the TooltipFactories `rawId`, `duration` and `strength` a potion effect tooltip is generated based on the given information on each line
