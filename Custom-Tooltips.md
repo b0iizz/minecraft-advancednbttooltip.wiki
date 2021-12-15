@@ -3,7 +3,7 @@ To create custom tooltips, you need to be able to create and understand JSON you
 ## Getting started
 To create a custom tooltip, just create a resourcepack containing a file 
 **"assets/_yournamespace_/tooltip/_yourtooltipname_.json"**. The contents of this file may look something like this:
-```
+```JSON
 {
   "text": {
     "id": "nbt_retarget",
